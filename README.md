@@ -1,17 +1,15 @@
 # Hisaya Sugita / きのやま (kinoyama)
 
 **iOS とWebの両方を、企画からリリース・運用まで一人で持てるエンジニアです。**
-Swift / SwiftUI のネイティブアプリと、Next.js / TypeScript / AWS のWebサービスを業務委託で開発しています。
+Swift / SwiftUI のネイティブアプリと、Next.js / TypeScript / AWS のWebサービスを開発しています。
 
-iOS & web engineer in Tokyo — native apps with Swift/SwiftUI, web services with Next.js, TypeScript and AWS. Available for contract work.
-
-**お仕事のご相談** → [somedea.com](https://somedea.com/#contact)（合同会社Somedea）
+**お仕事のご相談** → [somedea.com](https://somedea.com/#contact)（Somedea LLC）
 
 ---
 
 ## お手伝いできること
 
-- **iOSアプリの新規開発・機能追加** — SwiftUI / UIKit、Swift Concurrency、StoreKit（課金）、App Store 審査対応まで
+- **iOSアプリの新規開発・機能追加** — SwiftUI / UIKit、Swift Concurrency、StoreKit（課金）、App Store 審査対応など
 - **既存iOSアプリの改善** — モジュール分割、テスト整備、ビルド・リリースの自動化（fastlane / GitHub Actions / Bitrise）
 - **Webサービス・SaaSの開発** — Next.js / React / TypeScript、PostgreSQL・Drizzle ORM、認証、管理画面
 - **インフラ・運用** — AWS（ECS / RDS / S3 / CloudFront）を Terraform で構築、CI/CD、本番運用
@@ -33,7 +31,6 @@ iOS & web engineer in Tokyo — native apps with Swift/SwiftUI, web services wit
 企画・デザイン・開発・ストア運用まで自分で行っています。
 
 - **[真戦メモ](https://shinsen-recorder.somedea.com/)** — ゲーム「三國志 真戦」の編成・戦闘シミュレーション・戦報記録アプリ。iPhone / iPad / Android、**累計1万ダウンロード突破**（[App Store](https://apps.apple.com/jp/app/id6446957475) / [Google Play](https://play.google.com/store/apps/details?id=com.somedea.shinsenrecorder)）
-- **[かけた！ことばランド](https://apps.apple.com/jp/app/id6813067327)** — iPad 向けのひらがな書き取りアプリ。Apple Pencil 対応、買い切り課金
 - **[マイ株価](https://my-kabuka.somedea.com/)** — 世界の株価指数・為替を自分の並びで一覧できる Web サービス
 
 ## 公開しているツール

@@ -1,100 +1,59 @@
-# Hisaya Sugita
+# Hisaya Sugita / きのやま (kinoyama)
 
-## 👨‍💻About Me
+**iOS とWebの両方を、企画からリリース・運用まで一人で持てるエンジニアです。**
+Swift / SwiftUI のネイティブアプリと、Next.js / TypeScript / AWS のWebサービスを業務委託で開発しています。
 
-Software Developer from Japan.
+iOS & web engineer in Tokyo — native apps with Swift/SwiftUI, web services with Next.js, TypeScript and AWS. Available for contract work.
 
-I build iOS and web products across Swift, TypeScript, cloud infrastructure, and engineering quality.
+**お仕事のご相談** → [somedea.com](https://somedea.com/#contact)（合同会社Somedea）
 
-## Focus Areas
+---
 
-- iOS app development with SwiftUI, UIKit, Swift Concurrency, SwiftData, and release automation.
-- Full-stack product development with Next.js, React, TypeScript, PostgreSQL, and Drizzle ORM.
-- Cloud operations with AWS, Terraform, Docker, CI/CD, and production deployment workflows.
-- Engineering quality through modular architecture, design systems, automated testing, and static analysis.
+## お手伝いできること
 
-## 🛠 Tech Stack
+- **iOSアプリの新規開発・機能追加** — SwiftUI / UIKit、Swift Concurrency、StoreKit（課金）、App Store 審査対応まで
+- **既存iOSアプリの改善** — モジュール分割、テスト整備、ビルド・リリースの自動化（fastlane / GitHub Actions / Bitrise）
+- **Webサービス・SaaSの開発** — Next.js / React / TypeScript、PostgreSQL・Drizzle ORM、認証、管理画面
+- **インフラ・運用** — AWS（ECS / RDS / S3 / CloudFront）を Terraform で構築、CI/CD、本番運用
+- **AIを使った開発体制づくり** — Claude Code などのAIエージェントをチームの開発・レビュー工程に組み込む
 
-### Languages
+## 業務委託の実績
 
-![](https://img.shields.io/badge/-TypeScript-333.svg?style=flat&logo=typescript)
-![](https://img.shields.io/badge/-Swift-333.svg?style=flat&logo=swift)
+社名は守秘義務のため伏せています。
 
-### Mobile App
+| 期間 | 領域 | 担当 |
+| --- | --- | --- |
+| 2026 – 現在 | 鉄道会社の公式アプリ | iOS 開発 |
+| 2025 – 現在 | 歯科医院向け SaaS | Web（Next.js / TypeScript / PostgreSQL）・AWS インフラ |
+| 2024 – 2025 | ポイ活（リワード）系の toC アプリ | iOS 開発 |
+| 2022 – 2023 | 商業施設の公式アプリ | iOS 開発 |
 
-![](https://img.shields.io/badge/-iOS-333.svg?style=flat&logo=ios)
-![](https://img.shields.io/badge/-UIKit-333.svg?style=flat)
-![](https://img.shields.io/badge/-SwiftUI-333.svg?style=flat)
-![](https://img.shields.io/badge/-Swift%20Concurrency-333.svg?style=flat&logo=swift)
-![](https://img.shields.io/badge/-SwiftData-333.svg?style=flat&logo=swift)
-![](https://img.shields.io/badge/-Combine-333.svg?style=flat)
-![](https://img.shields.io/badge/-RxSwift-333.svg?style=flat&logo=reactivex)
-![](https://img.shields.io/badge/-Realm-333.svg?style=flat&logo=realm)
-![](https://img.shields.io/badge/-StoreKit-333.svg?style=flat&logo=apple)
+## 自社プロダクト（合同会社Somedea）
 
-### Web App
+企画・デザイン・開発・ストア運用まで自分で行っています。
 
-![](https://img.shields.io/badge/-Next.js-333.svg?style=flat&logo=nextdotjs)
-![](https://img.shields.io/badge/-React-333.svg?style=flat&logo=react)
-![](https://img.shields.io/badge/-Tailwind%20CSS-333.svg?style=flat&logo=tailwindcss)
-![](https://img.shields.io/badge/-Node.js-333.svg?style=flat&logo=nodejs)
+- **[真戦メモ](https://shinsen-recorder.somedea.com/)** — ゲーム「三國志 真戦」の編成・戦闘シミュレーション・戦報記録アプリ。iPhone / iPad / Android、**累計1万ダウンロード突破**（[App Store](https://apps.apple.com/jp/app/id6446957475) / [Google Play](https://play.google.com/store/apps/details?id=com.somedea.shinsenrecorder)）
+- **[かけた！ことばランド](https://apps.apple.com/jp/app/id6813067327)** — iPad 向けのひらがな書き取りアプリ。Apple Pencil 対応、買い切り課金
+- **[マイ株価](https://my-kabuka.somedea.com/)** — 世界の株価指数・為替を自分の並びで一覧できる Web サービス
 
-### Backend / Data / APIs
+## 公開しているツール
 
-![](https://img.shields.io/badge/-Firebase-333.svg?style=flat&logo=firebase)
-![](https://img.shields.io/badge/-Drizzle%20ORM-333.svg?style=flat)
-![](https://img.shields.io/badge/-Zod-333.svg?style=flat&logo=zod)
-![](https://img.shields.io/badge/-better--auth-333.svg?style=flat)
-![](https://img.shields.io/badge/-PostgreSQL-333.svg?style=flat&logo=postgresql)
-![](https://img.shields.io/badge/-OpenAPIGenerator-333.svg?style=flat)
+- **[visual-review-deck](https://github.com/hisaya-sugita/visual-review-deck)** — 画面の見た目チェックをスマホのスワイプカードにして、AIエージェントと人の間で受け渡すツール
 
-### Cloud / Infrastructure
+## 進め方
 
-![](https://img.shields.io/badge/-AWS-333.svg?style=flat&logo=amazon-aws)
-![](https://img.shields.io/badge/-Docker-333.svg?style=flat&logo=docker)
-![](https://img.shields.io/badge/-Terraform-333.svg?style=flat&logo=terraform)
-![](https://img.shields.io/badge/-Amazon%20ECS-333.svg?style=flat&logo=amazon-aws)
-![](https://img.shields.io/badge/-Amazon%20RDS-333.svg?style=flat&logo=amazon-aws)
-![](https://img.shields.io/badge/-Amazon%20S3-333.svg?style=flat&logo=amazon-s3)
-![](https://img.shields.io/badge/-CloudFront-333.svg?style=flat&logo=amazon-aws)
+- リモート中心。Slack などのテキストでこまめに進捗を共有します
+- 仕様の曖昧な点は、実装前に質問と提案で詰めます
+- 小さな Pull Request に分け、説明とテストを付けてレビューしやすくします
+- 引き継げるように、設計判断や手順はドキュメントに残します
 
-### Testing / Quality
+## 技術スタック
 
-![](https://img.shields.io/badge/-XCTest-333.svg?style=flat&logo=swift)
-![](https://img.shields.io/badge/-Vitest-333.svg?style=flat&logo=vitest)
-![](https://img.shields.io/badge/-Testing%20Library-333.svg?style=flat&logo=testinglibrary)
-![](https://img.shields.io/badge/-Puppeteer-333.svg?style=flat&logo=puppeteer)
-![](https://img.shields.io/badge/-SwiftLint-333.svg?style=flat&logo=swift)
-![](https://img.shields.io/badge/-SwiftFormat-333.svg?style=flat&logo=swift)
-![](https://img.shields.io/badge/-ESLint-333.svg?style=flat&logo=eslint)
-![](https://img.shields.io/badge/-Prettier-333.svg?style=flat&logo=prettier)
-![](https://img.shields.io/badge/-E2E%20Testing-333.svg?style=flat)
-
-### Development / Delivery
-
-![](https://img.shields.io/badge/-GitHub-333.svg?style=flat&logo=github)
-![](https://img.shields.io/badge/-GitHubActions-333.svg?style=flat&logo=github-actions)
-![](https://img.shields.io/badge/-Bitrise-333.svg?style=flat&logo=bitrise)
-![](https://img.shields.io/badge/-Xcode-333.svg?style=flat&logo=xcode)
-![](https://img.shields.io/badge/-XcodeGen-333.svg?style=flat)
-![](https://img.shields.io/badge/-Swift%20Package%20Manager-333.svg?style=flat&logo=swift)
-![](https://img.shields.io/badge/-CocoaPods-333.svg?style=flat&logo=cocoapods)
-![](https://img.shields.io/badge/-pnpm-333.svg?style=flat&logo=pnpm)
-
-### Release / Automation
-
-![](https://img.shields.io/badge/-fastlane-333.svg?style=flat&logo=fastlane)
-![](https://img.shields.io/badge/-Danger-333.svg?style=flat)
-![](https://img.shields.io/badge/-SwiftGen-333.svg?style=flat&logo=swift)
-![](https://img.shields.io/badge/-CI%2FCD-333.svg?style=flat&logo=github-actions)
-
-### Architecture / Practices
-
-![](https://img.shields.io/badge/-Modular%20Architecture-333.svg?style=flat)
-![](https://img.shields.io/badge/-Design%20System-333.svg?style=flat)
-![](https://img.shields.io/badge/-Infrastructure%20as%20Code-333.svg?style=flat&logo=terraform)
-![](https://img.shields.io/badge/-Type%20Safety-333.svg?style=flat&logo=typescript)
-
-### Design
-
-![](https://img.shields.io/badge/-Figma-333.svg?style=flat&logo=figma)
+| 分野 | 主に使うもの |
+| --- | --- |
+| iOS | Swift, SwiftUI, UIKit, Swift Concurrency, SwiftData, Combine, StoreKit |
+| Web | TypeScript, Next.js, React, Tailwind CSS, Node.js, Zod |
+| データ・API | PostgreSQL, Drizzle ORM, Firebase, OpenAPI Generator |
+| インフラ | AWS (ECS, RDS, S3, CloudFront), Terraform, Docker, Cloudflare |
+| 品質・自動化 | XCTest, Vitest, Testing Library, SwiftLint, ESLint, fastlane, GitHub Actions, Bitrise, Danger |
+| デザイン | Figma |

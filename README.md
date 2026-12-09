@@ -19,7 +19,7 @@
 - **見た目は人が判定する** — 機械で確かめられない画面の確認は、スマホで判定できるカードにして人に回す（[visual-review-deck](https://github.com/hisaya-sugita/visual-review-deck)）
 - **文脈を渡す** — リポジトリごとに設計方針・禁止事項・確認手順を書いた指示書を置き、誰のエージェントでも同じ前提で動くようにする
 - **権限を絞る** — 本番データベースや秘密情報に触れる操作は、エージェントの許可設定で止めておく
-- **一つのモデルに任せきらない** — Claude Code と Codex に相談・相互レビューをさせ、生成と審査を別のモデルに分ける
+- **一つのモデルに任せきらない** — Claude Code と Codex に相談・相互レビューをさせ、生成と審査を別のモデルに分ける（[claude-codex-bridge](https://github.com/hisaya-sugita/claude-codex-bridge)）
 
 ## 業務委託の実績
 

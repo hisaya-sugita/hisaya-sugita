@@ -1,19 +1,25 @@
 # Hisaya Sugita / きのやま (kinoyama)
 
-**iOS とWebの両方を、企画からリリース・運用まで一人で持てるエンジニアです。**
-Swift / SwiftUI のネイティブアプリと、Next.js / TypeScript / AWS のWebサービスを開発しています。
+**AIエージェントで速く作り、動くことを確かめてから渡す。iOSアプリとWebサービスを、企画から本番運用まで一人で持つエンジニアです。**
 
 **お仕事のご相談** → [somedea.com](https://somedea.com/#contact)（Somedea LLC）
 
 ---
 
-## お手伝いできること
+## 頼めること
 
-- **iOSアプリの新規開発・機能追加** — SwiftUI / UIKit、Swift Concurrency、StoreKit（課金）、App Store 審査対応など
-- **既存iOSアプリの改善** — モジュール分割、テスト整備、ビルド・リリースの自動化（fastlane / GitHub Actions / Bitrise）
-- **Webサービス・SaaSの開発** — Next.js / React / TypeScript、PostgreSQL・Drizzle ORM、認証、管理画面
-- **インフラ・運用** — AWS（ECS / RDS / S3 / CloudFront）を Terraform で構築、CI/CD、本番運用
-- **AIを使った開発体制づくり** — Claude Code などのAIエージェントをチームの開発・レビュー工程に組み込む
+- **少人数でのプロダクト開発** — 企画・設計・実装・リリース・運用を一人で通す。手数はAIエージェントで補う
+- **既存のアプリや業務へのAI機能の組み込み** — LLM API を使った生成・要約・審査の仕組みを、事実確認と人の確認を挟んで本番に載せる
+- **AIに書かせても壊れない開発フロー** — テスト、CI、AIレビューと人のレビュー、セキュリティ検査をマージ前の関門として組む
+- **チームへのAI開発環境の導入** — エージェント向けの指示書（CLAUDE.md / AGENTS.md）、共有コマンド・スキル
+
+## AIとの働き方
+
+- **動いた証拠を付けて渡す** — 「AIが書いた、たぶん動く」では渡さない。テスト結果、CI、シミュレーターや実機での確認結果を Pull Request に添える
+- **見た目は人が判定する** — 機械で確かめられない画面の確認は、スマホで判定できるカードにして人に回す（[visual-review-deck](https://github.com/hisaya-sugita/visual-review-deck)）
+- **文脈を渡す** — リポジトリごとに設計方針・禁止事項・確認手順を書いた指示書を置き、誰のエージェントでも同じ前提で動くようにする
+- **権限を絞る** — 本番データベースや秘密情報に触れる操作は、エージェントの許可設定で止めておく
+- **一つのモデルに任せきらない** — Claude Code と Codex に相談・相互レビューをさせ、生成と審査を別のモデルに分ける
 
 ## 業務委託の実績
 
@@ -22,7 +28,7 @@ Swift / SwiftUI のネイティブアプリと、Next.js / TypeScript / AWS のW
 | 期間 | 領域 | 担当 |
 | --- | --- | --- |
 | 2026 – 現在 | 鉄道会社の公式アプリ | iOS 開発 |
-| 2025 – 現在 | 歯科医院向け SaaS | Web（Next.js / TypeScript / PostgreSQL）・AWS インフラ |
+| 2025 – 現在 | 歯科医院向け SaaS | Web・AWS インフラ・AIエージェント前提の開発フロー整備 |
 | 2024 – 2025 | ポイ活（リワード）系の toC アプリ | iOS 開発 |
 | 2022 – 2023 | 商業施設の公式アプリ | iOS 開発 |
 
@@ -32,25 +38,8 @@ Swift / SwiftUI のネイティブアプリと、Next.js / TypeScript / AWS のW
 
 - **[真戦メモ](https://shinsen-recorder.somedea.com/)** — ゲーム「三國志 真戦」の編成・戦闘シミュレーション・戦報記録アプリ。iPhone / iPad / Android、**累計1万ダウンロード突破**（[App Store](https://apps.apple.com/jp/app/id6446957475) / [Google Play](https://play.google.com/store/apps/details?id=com.somedea.shinsenrecorder)）
 - **[マイ株価](https://my-kabuka.somedea.com/)** — 世界の株価指数・為替を自分の並びで一覧できる Web サービス
+- **AIで運用している仕組み** — 公式資料で裏付けを取り、生成と審査を別のモデルに分けたSNS自動配信システム（毎日定時に本番稼働）、調査・台本・音声・映像・予約投稿までの動画制作ツール
 
-## 公開しているツール
+## Skills
 
-- **[visual-review-deck](https://github.com/hisaya-sugita/visual-review-deck)** — 画面の見た目チェックをスマホのスワイプカードにして、AIエージェントと人の間で受け渡すツール
-
-## 進め方
-
-- リモート中心。Slack などのテキストでこまめに進捗を共有します
-- 仕様の曖昧な点は、実装前に質問と提案で詰めます
-- 小さな Pull Request に分け、説明とテストを付けてレビューしやすくします
-- 引き継げるように、設計判断や手順はドキュメントに残します
-
-## 技術スタック
-
-| 分野 | 主に使うもの |
-| --- | --- |
-| iOS | Swift, SwiftUI, UIKit, Swift Concurrency, SwiftData, Combine, StoreKit |
-| Web | TypeScript, Next.js, React, Tailwind CSS, Node.js, Zod |
-| データ・API | PostgreSQL, Drizzle ORM, Firebase, OpenAPI Generator |
-| インフラ | AWS (ECS, RDS, S3, CloudFront), Terraform, Docker, Cloudflare |
-| 品質・自動化 | XCTest, Vitest, Testing Library, SwiftLint, ESLint, fastlane, GitHub Actions, Bitrise, Danger |
-| デザイン | Figma |
+iOS: Swift, SwiftUI, UIKit, Swift Concurrency, SwiftData, StoreKit, XCTest, fastlane ／ Web: TypeScript, Next.js, React, PostgreSQL, Drizzle ORM, Firebase ／ Infra: AWS (ECS, RDS, S3, CloudFront), Terraform, Docker, Cloudflare, GitHub Actions ／ AI: Agentic engineering, Claude Code, Codex, MCP, Agent Skills, LLM API integration

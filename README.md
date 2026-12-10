@@ -1,6 +1,7 @@
 # Hisaya Sugita / きのやま (kinoyama)
 
-**AIエージェントで速く作り、動くことを確かめてから渡す。iOSアプリとWebサービスを、企画から本番運用まで一人で持つエンジニアです。**
+**iOS とWebの両方を、企画からリリース・運用まで一人で持てるエンジニアです。**
+Swift / SwiftUI のネイティブアプリと、Next.js / TypeScript / AWS のWebサービスを開発しています。
 
 **お仕事のご相談** → [somedea.com](https://somedea.com/#contact)（Somedea LLC）
 

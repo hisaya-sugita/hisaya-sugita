@@ -3,25 +3,12 @@ from cards import Card, THEMES
 
 
 def hero(theme):
-    c = Card(theme, 487, 'KINOYAMA / Hisaya Sugita — iOS & Web Engineer')
-    # Custom geometric wordmark. The open peaks of the two As echo "yama".
-    c.parts.append(f'''<g transform="translate(37 59) scale(.85 1.06)"
-        fill="none" stroke="{c.ink}" stroke-width="15" stroke-linejoin="miter">
-      <path d="M0 0V148 M0 90L87 4 M39 52L90 144 M117 0V148
-               M151 148V8H153L240 140H242V0
-               M317 5C252 5 252 143 317 143S382 5 317 5Z
-               M386 3L431 79L476 3 M431 79V148
-               M460 146L511 8H513L564 146 M483 94H541
-               M588 148V8H590L639 91L688 8H690V148
-               M714 146L765 8H767L818 146"/>
-      <path d="M737 94H795" stroke="{c.accent}"/>
-    </g>''')
-    c.rule(267)
-    c.text(30, 320, 'Hisaya Sugita  /  きのやま', 31, weight=600)
-    c.text(730, 320, 'somedea.com ↗', 26, c.muted, end=True)
-    c.text(30, 363, 'iOS & Web Engineer', 29)
-    c.rule(396)
-    c.text(30, 450, 'Swift  /  SwiftUI  /  Next.js  /  TypeScript  /  AWS', 27, c.muted)
+    c = Card(theme, 213, 'Hisaya Sugita — iOS & Web Engineer')
+    c.text(30, 54, 'Hisaya Sugita  /  きのやま', 31, weight=600)
+    c.text(730, 54, 'somedea.com ↗', 26, c.muted, end=True)
+    c.text(30, 97, 'iOS & Web Engineer', 29)
+    c.rule(130)
+    c.text(30, 181, 'Swift  /  SwiftUI  /  Next.js  /  TypeScript  /  AWS', 27, c.muted)
     c.save('hero')
 
 

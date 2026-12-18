@@ -1,11 +1,15 @@
-<a href="https://somedea.com/"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/hero-dark.svg"><img src="assets/hero-light.svg" width="100%" alt="KINOYAMA — Hisaya Sugita / きのやま — iOS &amp; Web Engineer / Swift, SwiftUI, Next.js, TypeScript, AWS"></picture></a>
+<a href="https://somedea.com/"><img src="assets/kinoyama.png" width="100%" alt="KINOYAMA"></a>
+<a href="https://somedea.com/"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/hero-dark.svg"><img src="assets/hero-light.svg" width="100%" alt="Hisaya Sugita / きのやま — iOS &amp; Web Engineer / Swift, SwiftUI, Next.js, TypeScript, AWS"></picture></a>
 
-**iOS とWebの両方を、企画からリリース・運用まで一人で持てるエンジニアです。**<br>
+こんにちは、**きのやま**です。普段はiOSアプリやWebサービスを作っています。<br>
+「真戦メモ」と「マイ株価」は、どちらも自分で企画して、今も一人で開発・運用しています。
+
 [お仕事のご相談 ↗](https://somedea.com/#contact)
 
 <picture><source media="(prefers-color-scheme: dark)" srcset="assets/github-dark.svg"><img src="assets/github-light.svg" width="100%" alt="GitHub — 過去1年間の週別コントリビューション、活動日数、最長連続日数、週間最多件数、平日と週末の内訳"></picture>
 
 <a href="https://somedea.com/"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/projects-dark.svg"><img src="assets/projects-light.svg" width="100%" alt="Projects — 合同会社Somedea"></picture></a>
+<a href="https://somedea.com/"><img src="assets/somedea.png" width="100%" alt="SOMEDEA — Infinite ideas. Boundless possibilities."></a>
 <a href="https://shinsen-recorder.somedea.com/"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/shinsen-dark.svg"><img src="assets/shinsen-light.svg" width="100%" alt="真戦メモ — 三國志 真戦の編成・戦闘シミュレーション・戦報記録アプリ。iPhone / iPad / Android、累計1万ダウンロード突破"></picture></a>
 <a href="https://my-kabuka.somedea.com/"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/kabuka-dark.svg"><img src="assets/kabuka-light.svg" width="100%" alt="マイ株価 — 世界の株価指数と為替を好きな順に並べて一覧表示できるWebサービス"></picture></a>
 

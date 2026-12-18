@@ -1,19 +1,39 @@
-name: GitHub-Profile-Summary-Cards
-
+name: Profile activity
 on:
-  schedule: # execute every 24 hours
-    - cron: '* */24 * * *'
+  schedule:
+    - cron: '32 15 * * *'
   workflow_dispatch:
 
-jobs:
-  generate:
-    runs-on: ubuntu-latest
-    name: generate
+permissions:
+  contents: write
 
+jobs:
+  update:
+    if: github.ref == 'refs/heads/main'
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
     steps:
-      - uses: actions/checkout@v2
-      - uses: vn7n24fzkq/github-profile-summary-cards@release
+      - uses: actions/checkout@d23441a48e516b6c34aea4fa41551a30e30af803 # v6
+      - name: Render the public GitHub calendar
         env:
-          GITHUB_TOKEN: ${{ secrets.PROFILE_SUMMARY_CARDS_TOKEN }}
-        with:
-          USERNAME: ${{ github.repository_owner }}
+          GH_TOKEN: ${{ github.token }}
+        shell: bash
+        run: |
+          gh api graphql -f query='query {
+            user(login: "hisaya-sugita") {
+              contributionsCollection {
+                contributionCalendar {
+                  totalContributions
+                  weeks { contributionDays { date contributionCount } }
+                }
+              }
+            }
+          }' | python3 scripts/activity.py
+      - name: Publish changed charts
+        run: |
+          git add assets/github-{dark,light}.svg
+          git diff --cached --quiet && exit 0
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git commit -m 'chore: refresh GitHub activity'
+          git push

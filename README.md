@@ -1,6 +1,7 @@
 <a href="https://somedea.com/"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/hero-dark.svg"><img src="assets/hero-light.svg" width="100%" alt="KINOYAMA — Hisaya Sugita / きのやま — iOS &amp; Web Engineer / Swift, SwiftUI, Next.js, TypeScript, AWS"></picture></a>
 
-**iOS とWebの両方を、企画からリリース・運用まで一人で持てるエンジニアです。**　[お仕事のご相談 ↗](https://somedea.com/#contact)
+**iOS とWebの両方を、企画からリリース・運用まで一人で持てるエンジニアです。**<br>
+[お仕事のご相談 ↗](https://somedea.com/#contact)
 
 <picture><source media="(prefers-color-scheme: dark)" srcset="assets/github-dark.svg"><img src="assets/github-light.svg" width="100%" alt="GitHub — 過去1年間の週別コントリビューション、活動日数、最長連続日数、週間最多件数、平日と週末の内訳"></picture>
 

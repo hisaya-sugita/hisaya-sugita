@@ -26,14 +26,16 @@ def draw(theme, calendar):
     peak = max(counts) or 1
     step = 700 / len(counts)
     last_month = None
+    last_label = -3
     for i, (week, count) in enumerate(zip(weeks, counts)):
         x = round(30 + step * i)
         height = max(2, round(125 * count / peak)) if count else 2
         c.rect(x, 302 - height, round(step * .7), height, c.accent if count else c.line)
         month = int(week['contributionDays'][0]['date'][5:7])
-        if month != last_month and i < len(weeks) - 2 and (i == 0 or i > 2):
+        if month != last_month and i < len(weeks) - 2 and i - last_label >= 3:
             c.text(x, 335, month, 22, c.muted, mono=True)
-        last_month = month
+            last_month = month
+            last_label = i
     c.rule(365)
     for x, label, value in [(30, 'Active days', sum(v > 0 for v in days.values())),
                             (272, 'Longest streak', longest), (530, 'Peak week', max(counts))]:

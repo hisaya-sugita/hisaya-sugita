@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="653" viewBox="0 0 760 653">
+<title>Skills</title>
+<g font-family="Arial, Helvetica, Hiragino Sans, Yu Gothic, Meiryo, sans-serif">
+<rect x="0" y="0" width="760" height="653" fill="#0a0e0f"/>
+<text x="30" y="70" text-anchor="start" font-size="40" font-weight="600" fill="#f0f4f4">Skills</text>
+<text x="730" y="70" text-anchor="end" font-size="24" font-weight="400" fill="#afbabc">Tools &amp; technologies</text>
+<rect x="30" y="96" width="700" height="1" fill="#2a3234"/>
+<text x="30" y="152" text-anchor="start" font-size="25" font-weight="400" fill="#afbabc">iOS</text>
+<text x="236" y="152" text-anchor="start" font-size="25" font-weight="400" fill="#f0f4f4">Swift, SwiftUI, UIKit, Swift Concurrency</text>
+<text x="236" y="193" text-anchor="start" font-size="25" font-weight="400" fill="#f0f4f4">SwiftData, StoreKit, XCTest, fastlane</text>
+<rect x="30" y="234" width="700" height="1" fill="#2a3234"/>
+<text x="30" y="285" text-anchor="start" font-size="25" font-weight="400" fill="#afbabc">Web</text>
+<text x="236" y="285" text-anchor="start" font-size="25" font-weight="400" fill="#f0f4f4">TypeScript, Next.js, React, PostgreSQL</text>
+<text x="236" y="326" text-anchor="start" font-size="25" font-weight="400" fill="#f0f4f4">Drizzle ORM, Firebase</text>
+<rect x="30" y="367" width="700" height="1" fill="#2a3234"/>
+<text x="30" y="418" text-anchor="start" font-size="25" font-weight="400" fill="#afbabc">Infrastructure</text>
+<text x="236" y="418" text-anchor="start" font-size="25" font-weight="400" fill="#f0f4f4">AWS (ECS, RDS, S3, CloudFront)</text>
+<text x="236" y="459" text-anchor="start" font-size="25" font-weight="400" fill="#f0f4f4">Terraform, Docker, Cloudflare</text>
+<rect x="30" y="500" width="700" height="1" fill="#2a3234"/>
+<text x="30" y="551" text-anchor="start" font-size="25" font-weight="400" fill="#afbabc">Automation</text>
+<text x="236" y="551" text-anchor="start" font-size="25" font-weight="400" fill="#f0f4f4">GitHub Actions, Claude Code, Codex</text>
+<text x="236" y="592" text-anchor="start" font-size="25" font-weight="400" fill="#f0f4f4">MCP, Agent Skills, LLM APIs</text>
+</g></svg>

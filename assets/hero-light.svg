@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="487" viewBox="0 0 760 487">
+<title>KINOYAMA / Hisaya Sugita — iOS &amp; Web Engineer</title>
+<g font-family="Arial, Helvetica, Hiragino Sans, Yu Gothic, Meiryo, sans-serif">
+<rect x="0" y="0" width="760" height="487" fill="#f8faf9"/>
+<g transform="translate(37 59) scale(.85 1.06)"
+        fill="none" stroke="#111819" stroke-width="15" stroke-linejoin="miter">
+      <path d="M0 0V148 M0 90L87 4 M39 52L90 144 M117 0V148
+               M151 148V8H153L240 140H242V0
+               M317 5C252 5 252 143 317 143S382 5 317 5Z
+               M386 3L431 79L476 3 M431 79V148
+               M460 146L511 8H513L564 146 M483 94H541
+               M588 148V8H590L639 91L688 8H690V148
+               M714 146L765 8H767L818 146"/>
+      <path d="M737 94H795" stroke="#087781"/>
+    </g>
+<rect x="30" y="267" width="700" height="1" fill="#d2dddf"/>
+<text x="30" y="320" text-anchor="start" font-size="31" font-weight="600" fill="#111819">Hisaya Sugita  /  きのやま</text>
+<text x="730" y="320" text-anchor="end" font-size="26" font-weight="400" fill="#4f6064">somedea.com ↗</text>
+<text x="30" y="363" text-anchor="start" font-size="29" font-weight="400" fill="#111819">iOS &amp; Web Engineer</text>
+<rect x="30" y="396" width="700" height="1" fill="#d2dddf"/>
+<text x="30" y="450" text-anchor="start" font-size="27" font-weight="400" fill="#4f6064">Swift  /  SwiftUI  /  Next.js  /  TypeScript  /  AWS</text>
+</g></svg>

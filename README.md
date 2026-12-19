@@ -1,8 +1,8 @@
 <a href="https://somedea.com/"><img src="assets/kinoyama.png" width="100%" alt="KINOYAMA"></a>
 <a href="https://somedea.com/"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/hero-dark.svg"><img src="assets/hero-light.svg" width="100%" alt="Hisaya Sugita / きのやま — Mobile &amp; Full Stack Engineer / Swift, SwiftUI, Next.js, TypeScript, AWS"></picture></a>
 
-こんにちは、**きのやま**です。[合同会社Somedea](https://somedea.com/)のCEOをしています。<br>
-「真戦メモ」や「マイ株価」の開発・運営も手がけています。
+こんにちは、**きのやま**です。<br>
+[Somedea](https://somedea.com/)という小さな会社を営んでいます。
 
 **半径5mの、「なんだかいいな」を増やしたい。**<br>
 無駄をたのしむ。余白を埋めない。

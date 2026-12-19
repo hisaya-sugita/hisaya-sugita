@@ -4,7 +4,7 @@
 こんにちは、**きのやま**です。<br>
 [Somedea](https://somedea.com/)という小さな会社を営んでいます。
 
-<strong>『半径5mの、「なんだかいいな」を増やしたい。<br>
+<strong>『半径5mの「なんだかいいな」を増やしたい。<br>
 無駄をたのしむ。余白を埋めない。』</strong>をモットーに活動しています。
 
 [お仕事のご相談 ↗](https://somedea.com/#contact)

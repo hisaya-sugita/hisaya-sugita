@@ -1,5 +1,5 @@
 <a href="https://somedea.com/"><img src="assets/kinoyama.png" width="100%" alt="KINOYAMA"></a>
-<a href="https://somedea.com/"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/hero-dark.svg"><img src="assets/hero-light.svg" width="100%" alt="Hisaya Sugita / きのやま — Mobile &amp; Full Stack Engineer / Swift, SwiftUI, Flutter, Firebase, Next.js, TypeScript, Ruby on Rails, AWS"></picture></a>
+<a href="https://somedea.com/"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/hero-dark.svg"><img src="assets/hero-light.svg" width="100%" alt="Hisaya Sugita / きのやま — Mobile &amp; Web Engineer / Swift, SwiftUI, Flutter, Firebase, Next.js, TypeScript, Ruby on Rails, AWS"></picture></a>
 
 こんにちは、**きのやま**です。<br>
 [Somedea](https://somedea.com/)という小さな会社を営んでいます。

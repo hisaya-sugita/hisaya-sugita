@@ -1,8 +1,12 @@
 <a href="https://somedea.com/"><img src="assets/kinoyama.png" width="100%" alt="KINOYAMA"></a>
-<a href="https://somedea.com/"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/hero-dark.svg"><img src="assets/hero-light.svg" width="100%" alt="Hisaya Sugita / きのやま — iOS &amp; Web Engineer / Swift, SwiftUI, Next.js, TypeScript, AWS"></picture></a>
+<a href="https://somedea.com/"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/hero-dark.svg"><img src="assets/hero-light.svg" width="100%" alt="Hisaya Sugita / きのやま — Mobile &amp; Full Stack Engineer / Swift, SwiftUI, Next.js, TypeScript, AWS"></picture></a>
 
-こんにちは、**きのやま**です。普段はiOSアプリやWebサービスを作っています。<br>
-「真戦メモ」と「マイ株価」は、どちらも自分で企画して、今も一人で開発・運用しています。
+こんにちは、**きのやま**です。[Somedea](https://somedea.com/)で「真戦メモ」や「マイ株価」をつくっています。
+
+**半径5mの、「なんだかいいな」を増やしたい。**<br>
+無駄をたのしむ。余白を埋めない。
+
+ものづくりで大切にしていることです。
 
 [お仕事のご相談 ↗](https://somedea.com/#contact)
 

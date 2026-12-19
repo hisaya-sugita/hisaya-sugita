@@ -3,10 +3,10 @@ from cards import Card, THEMES
 
 
 def hero(theme):
-    c = Card(theme, 213, 'Hisaya Sugita — iOS & Web Engineer')
+    c = Card(theme, 213, 'Hisaya Sugita — Mobile & Full Stack Engineer')
     c.text(30, 54, 'Hisaya Sugita  /  きのやま', 31, weight=600)
     c.text(730, 54, 'somedea.com ↗', 26, c.muted, end=True)
-    c.text(30, 97, 'iOS & Web Engineer', 29)
+    c.text(30, 97, 'Mobile & Full Stack Engineer', 29)
     c.rule(130)
     c.text(30, 181, 'Swift  /  SwiftUI  /  Next.js  /  TypeScript  /  AWS', 27, c.muted)
     c.save('hero')

@@ -19,35 +19,40 @@ def draw(theme, calendar):
         longest = max(current, longest)
         activity[date.fromisoformat(day).weekday()] += count
     counts = [sum(d['contributionCount'] for d in week['contributionDays']) for week in weeks]
-    c = Card(theme, 625, f'{total:,} GitHub contributions in the last year')
-    c.heading('GitHub', '@hisaya-sugita')
-    c.text(30, 150, 'Contributions in the last year')
-    c.text(730, 150, f'{total:,}', 34, weight=600, end=True, mono=True)
+    c = Card(theme, 632, f'{total:,} GitHub contributions in the last year')
+    c.heading('GitHub', '04', '@hisaya-sugita')
+    c.text(32, 166, f'{total:,}', 54, weight=700)
+    c.text(728, 163, 'Contributions in the last year', 25, c.muted, end=True)
     peak = max(counts) or 1
-    step = 700 / len(counts)
+    step = 696 / len(counts)
     last_month = None
-    last_label = -3
+    last_label = -4
+    for y in [206, 278, 350]:
+        c.rule(y)
     for i, (week, count) in enumerate(zip(weeks, counts)):
-        x = round(30 + step * i)
-        height = max(2, round(125 * count / peak)) if count else 2
-        c.rect(x, 302 - height, round(step * .7), height, c.accent if count else c.line)
+        x = round(32 + step * i)
+        height = max(2, round(144 * count / peak)) if count else 0
+        if height:
+            color = c.accent if count == peak else ('#399950' if theme == 'dark' else '#48a761')
+            c.rect(x, 350 - height, max(1, round(step * .72)), height, color, 2)
         month = int(week['contributionDays'][0]['date'][5:7])
         if month != last_month and i < len(weeks) - 2 and i - last_label >= 3:
-            c.text(x, 335, month, 22, c.muted, mono=True)
+            c.text(x, 383, f'{month:02}', 20, c.muted, mono=True)
             last_month = month
             last_label = i
-    c.rule(365)
-    for x, label, value in [(30, 'Active days', sum(v > 0 for v in days.values())),
-                            (272, 'Longest streak', longest), (530, 'Peak week', max(counts))]:
-        c.text(x, 411, label, 24, c.muted)
-        c.text(x, 462, f'{value:,}', 40, mono=True)
-    c.rule(489)
-    c.text(30, 540, 'Contributions by weekday', 24)
+    c.rule(413)
+    for x, label, value in [(32, 'Active days', sum(v > 0 for v in days.values())),
+                            (275, 'Longest streak', longest), (524, 'Peak week', max(counts))]:
+        c.text(x, 466, f'{value:,}', 38, weight=700)
+        c.text(x, 503, label, 24, c.muted)
+    for x in [245, 494]:
+        c.rect(x, 438, 1, 68, c.line)
     weekend = activity[5] + activity[6]
-    c.text(730, 540, f'Mon–Fri  {total-weekend:,}    Sat–Sun  {weekend:,}', 23, c.muted, end=True)
-    cutoff = round(700 * (total - weekend) / total) if total else 0
-    c.rect(30, 568, 700, 12, c.muted)
-    c.rect(30, 568, cutoff, 12, c.accent)
+    c.text(32, 566, f'Mon–Fri   {total-weekend:,}', 24)
+    c.text(728, 566, f'Sat–Sun   {weekend:,}', 24, c.muted, end=True)
+    cutoff = round(696 * (total - weekend) / total) if total else 0
+    c.rect(32, 586, 696, 10, c.muted, 5)
+    c.rect(32, 586, cutoff, 10, c.accent, 5)
     c.save('github')
 
 

@@ -1,8 +1,9 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="760" height="110" viewBox="0 0 760 110">
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="760" height="94" viewBox="0 0 760 94">
 <title>Open Source</title>
 <g font-family="Arial, Helvetica, Hiragino Sans, Yu Gothic, Meiryo, sans-serif">
-<rect x="0" y="0" width="760" height="110" fill="#0a0e0f"/>
-<text x="30" y="70" text-anchor="start" font-size="40" font-weight="600" fill="#f0f4f4">Open Source</text>
-<text x="730" y="70" text-anchor="end" font-size="24" font-weight="400" fill="#afbabc">Developer tools</text>
-<rect x="30" y="96" width="700" height="1" fill="#2a3234"/>
+<rect x="0" y="0" width="760" height="94" rx="0" fill="#101211"/>
+<text x="32" y="65" text-anchor="start" font-size="23" font-weight="600" fill="#51d149" font-family="Menlo, Consolas, monospace">02</text>
+<text x="91" y="65" text-anchor="start" font-size="39" font-weight="700" fill="#f5f7f4">Open Source</text>
+<text x="728" y="64" text-anchor="end" font-size="23" font-weight="400" fill="#b0b9b1">Developer tools</text>
+<rect x="32" y="91" width="696" height="1" rx="0" fill="#303630"/>
 </g></svg>

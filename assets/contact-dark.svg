@@ -1,8 +1,8 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="760" height="110" viewBox="0 0 760 110">
-<title>お仕事のご相談</title>
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="760" height="145" viewBox="0 0 760 145">
+<title>お仕事のご相談 — somedea.com</title>
 <g font-family="Arial, Helvetica, Hiragino Sans, Yu Gothic, Meiryo, sans-serif">
-<rect x="0" y="0" width="760" height="110" fill="#0a0e0f"/>
-<text x="30" y="70" text-anchor="start" font-size="40" font-weight="600" fill="#f0f4f4">お仕事のご相談</text>
-<text x="730" y="70" text-anchor="end" font-size="24" font-weight="400" fill="#afbabc">somedea.com ↗</text>
-<rect x="30" y="96" width="700" height="1" fill="#2a3234"/>
+<rect x="0" y="0" width="760" height="145" rx="0" fill="#0c2515"/>
+<text x="32" y="66" text-anchor="start" font-size="34" font-weight="600" fill="#f5f7f4">お仕事のご相談</text>
+<text x="32" y="109" text-anchor="start" font-size="25" font-weight="400" fill="#b0b9b1">somedea.com</text>
+<path d="M661 97l53 -53m-53 0h53v53" stroke="#51d149" fill="none" stroke-width="3"/>
 </g></svg>

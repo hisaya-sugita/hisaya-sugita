@@ -1,12 +1,13 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="760" height="270" viewBox="0 0 760 270">
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="760" height="194" viewBox="0 0 760 194">
 <title>claude-codex-bridge</title>
 <g font-family="Arial, Helvetica, Hiragino Sans, Yu Gothic, Meiryo, sans-serif">
-<rect x="0" y="0" width="760" height="270" fill="#141a1c"/>
-<text x="342" y="198" text-anchor="start" font-size="159" font-weight="700" fill="#222a2c">Bridge</text>
-<circle cx="34" cy="38" r="5" fill="#93d7df"/>
-<text x="51" y="47" text-anchor="start" font-size="24" font-weight="400" fill="#f0f4f4">GitHub</text>
-<text x="730" y="47" text-anchor="end" font-size="24" font-weight="400" fill="#afbabc">JavaScript</text>
-<text x="30" y="179" text-anchor="start" font-size="25" font-weight="400" fill="#f0f4f4">Claude Code と Codex のセッションをつなぐ</text>
-<text x="30" y="239" text-anchor="start" font-size="46" font-weight="600" fill="#f0f4f4">claude-codex-bridge</text>
-<text x="730" y="236" text-anchor="end" font-size="36" font-weight="400" fill="#93d7df">↗</text>
+<rect x="0" y="0" width="760" height="194" rx="0" fill="#181c19"/>
+<g stroke="#51d149" stroke-width="3" fill="#181c19">
+<rect x="54" y="52" width="48" height="89" rx="24" transform="rotate(40 78 96)" fill="none"/>
+<rect x="94" y="52" width="48" height="89" rx="24" transform="rotate(40 118 96)" fill="none"/>
+</g>
+<text x="183" y="50" text-anchor="start" font-size="22" font-weight="400" fill="#b0b9b1" font-family="Menlo, Consolas, monospace">JavaScript</text>
+<text x="183" y="105" text-anchor="start" font-size="38" font-weight="600" fill="#f5f7f4">claude-codex-bridge</text>
+<text x="183" y="151" text-anchor="start" font-size="23" font-weight="400" fill="#f5f7f4">Claude Code と Codex のセッションをつなぐ</text>
+<path d="M703 57l22 -22m-22 0h22v22" stroke="#51d149" fill="none" stroke-width="3"/>
 </g></svg>

@@ -1,25 +1,26 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="760" height="595" viewBox="0 0 760 595">
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="760" height="595" viewBox="0 0 760 595">
 <title>Timeline — 業務委託の実績</title>
 <g font-family="Arial, Helvetica, Hiragino Sans, Yu Gothic, Meiryo, sans-serif">
-<rect x="0" y="0" width="760" height="595" fill="#f8faf9"/>
-<text x="30" y="70" text-anchor="start" font-size="40" font-weight="600" fill="#111819">Timeline</text>
-<text x="730" y="70" text-anchor="end" font-size="24" font-weight="400" fill="#4f6064">業務委託の実績</text>
-<rect x="30" y="96" width="700" height="1" fill="#d2dddf"/>
-<rect x="214" y="151" width="2" height="348" fill="#d2dddf"/>
-<rect x="208" y="144" width="14" height="14" fill="#087781"/>
-<text x="30" y="160" text-anchor="start" font-size="24" font-weight="400" fill="#4f6064">2026 – 現在</text>
-<text x="250" y="160" text-anchor="start" font-size="28" font-weight="600" fill="#111819">鉄道会社の公式アプリ</text>
-<text x="250" y="202" text-anchor="start" font-size="22" font-weight="400" fill="#4f6064">iOS 開発</text>
-<rect x="208" y="260" width="14" height="14" fill="#087781"/>
-<text x="30" y="276" text-anchor="start" font-size="24" font-weight="400" fill="#4f6064">2025 – 現在</text>
-<text x="250" y="276" text-anchor="start" font-size="28" font-weight="600" fill="#111819">歯科医院向け SaaS</text>
-<text x="250" y="318" text-anchor="start" font-size="22" font-weight="400" fill="#4f6064">Web・AWS・AI を使った開発フローの整備</text>
-<rect x="208" y="376" width="14" height="14" fill="#4f6064"/>
-<text x="30" y="392" text-anchor="start" font-size="24" font-weight="400" fill="#4f6064">2024 – 2026</text>
-<text x="250" y="392" text-anchor="start" font-size="28" font-weight="600" fill="#111819">料理動画アプリ・ポイ活アプリ</text>
-<text x="250" y="434" text-anchor="start" font-size="22" font-weight="400" fill="#4f6064">iOS 開発</text>
-<rect x="208" y="492" width="14" height="14" fill="#4f6064"/>
-<text x="30" y="508" text-anchor="start" font-size="24" font-weight="400" fill="#4f6064">2022 – 2023</text>
-<text x="250" y="508" text-anchor="start" font-size="28" font-weight="600" fill="#111819">商業施設の公式アプリ</text>
-<text x="250" y="550" text-anchor="start" font-size="22" font-weight="400" fill="#4f6064">iOS 開発</text>
+<rect x="0" y="0" width="760" height="595" rx="0" fill="#f8faf7"/>
+<text x="32" y="65" text-anchor="start" font-size="23" font-weight="600" fill="#167321" font-family="Menlo, Consolas, monospace">05</text>
+<text x="91" y="65" text-anchor="start" font-size="39" font-weight="700" fill="#101711">Timeline</text>
+<text x="728" y="64" text-anchor="end" font-size="23" font-weight="400" fill="#495749">業務委託の実績</text>
+<rect x="32" y="91" width="696" height="1" rx="0" fill="#d7dfd6"/>
+<rect x="214" y="151" width="2" height="348" rx="0" fill="#d7dfd6"/>
+<rect x="208" y="144" width="14" height="14" rx="0" fill="#167321"/>
+<text x="30" y="160" text-anchor="start" font-size="24" font-weight="400" fill="#495749">2026 – 現在</text>
+<text x="250" y="160" text-anchor="start" font-size="28" font-weight="600" fill="#101711">鉄道会社の公式アプリ</text>
+<text x="250" y="202" text-anchor="start" font-size="22" font-weight="400" fill="#495749">iOS 開発</text>
+<rect x="208" y="260" width="14" height="14" rx="0" fill="#167321"/>
+<text x="30" y="276" text-anchor="start" font-size="24" font-weight="400" fill="#495749">2025 – 現在</text>
+<text x="250" y="276" text-anchor="start" font-size="28" font-weight="600" fill="#101711">歯科医院向け SaaS</text>
+<text x="250" y="318" text-anchor="start" font-size="22" font-weight="400" fill="#495749">Web・AWS・AI を使った開発フローの整備</text>
+<rect x="208" y="376" width="14" height="14" rx="0" fill="#495749"/>
+<text x="30" y="392" text-anchor="start" font-size="24" font-weight="400" fill="#495749">2024 – 2026</text>
+<text x="250" y="392" text-anchor="start" font-size="28" font-weight="600" fill="#101711">料理動画アプリ・ポイ活アプリ</text>
+<text x="250" y="434" text-anchor="start" font-size="22" font-weight="400" fill="#495749">iOS 開発</text>
+<rect x="208" y="492" width="14" height="14" rx="0" fill="#495749"/>
+<text x="30" y="508" text-anchor="start" font-size="24" font-weight="400" fill="#495749">2022 – 2023</text>
+<text x="250" y="508" text-anchor="start" font-size="28" font-weight="600" fill="#101711">商業施設の公式アプリ</text>
+<text x="250" y="550" text-anchor="start" font-size="22" font-weight="400" fill="#495749">iOS 開発</text>
 </g></svg>

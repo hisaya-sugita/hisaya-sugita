@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="760" height="424" viewBox="0 0 760 424">
+<title>KINOYAMA — Hisaya Sugita — Mobile &amp; Web Engineer</title>
+<g font-family="Arial, Helvetica, Hiragino Sans, Yu Gothic, Meiryo, sans-serif">
+<rect x="0" y="0" width="760" height="424" rx="0" fill="#080a08"/>
+<g transform="translate(32 46) scale(1.036 1.12)" fill="#30bd2c">
+      <path d="M0 0H32V42L48 0H82L56 55L83 122H46L32 75V122H0Z"/>
+      <path d="M89 0H119V122H89Z"/>
+      <path d="M126 122V-2L174 51V0H205V124L157 72V122Z"/>
+      <ellipse cx="252" cy="61" rx="41" ry="63"/>
+      <path d="M294 0H330L339 34L348 0H383L352 72V122H321V72Z"/>
+      <path id="peak" d="M357 122L401 -4L445 122H411L408 114H394L391 122Z"/>
+      <path d="M450 122L461 -2L495 39L529 -2L540 122H514L511 99L495 125L479 99L476 122Z"/>
+      <use xlink:href="#peak" x="189"/>
+      <circle cx="652" cy="44" r="14"/><circle cx="652" cy="88" r="14"/>
+    </g>
+<rect x="32" y="211" width="320" height="6" rx="0" fill="#30bd2c"/>
+<text x="728" y="222" text-anchor="end" font-size="30" font-weight="600" fill="#30bd2c">Mobile &amp; Web Engineer</text>
+<text x="32" y="286" font-size="30" font-weight="700" fill="#f5f7f4">Hisaya Sugita<tspan dx="6" font-size="26" font-weight="400" fill="#b0b9b1">（きのやま）</tspan></text>
+<text x="694" y="285" text-anchor="end" font-size="24" font-weight="400" fill="#b0b9b1">somedea.com</text>
+<path d="M709 284l18 -18m-18 0h18v18" stroke="#30bd2c" fill="none" stroke-width="3"/>
+<rect x="32" y="310" width="696" height="1" rx="0" fill="#303630"/>
+<text x="32" y="353" text-anchor="start" font-size="26" font-weight="400" fill="#b0b9b1">Swift  /  SwiftUI  /  Flutter  /  Firebase</text>
+<text x="32" y="392" text-anchor="start" font-size="26" font-weight="400" fill="#b0b9b1">Next.js  /  TypeScript  /  Ruby on Rails  /  AWS</text>
+</g></svg>

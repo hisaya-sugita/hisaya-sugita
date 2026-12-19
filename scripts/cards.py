@@ -2,7 +2,7 @@
 from html import escape
 from pathlib import Path
 
-ASSETS = Path(__file__).resolve().parents[1] / 'assets'
+ASSETS = Path(__file__).resolve().parents[1] / 'assets' / 'cards'
 THEMES = {
     'dark': ('#101211', '#f5f7f4', '#b0b9b1', '#303630', '#51d149', '#181c19'),
     'light': ('#f8faf7', '#101711', '#495749', '#d7dfd6', '#167321', '#eff4ed'),

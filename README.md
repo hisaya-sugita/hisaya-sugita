@@ -1,4 +1,4 @@
-<a href="https://somedea.com/"><img src="assets/hero.svg" width="100%" alt="KINOYAMA — Hisaya Sugita（きのやま） — Mobile &amp; Web Engineer / Swift, SwiftUI, Flutter, Firebase, Next.js, TypeScript, Ruby on Rails, AWS"></a>
+<a href="https://somedea.com/"><img src="assets/cards/hero.svg" width="100%" alt="KINOYAMA — Hisaya Sugita（きのやま） — Mobile &amp; Web Engineer / Swift, SwiftUI, Flutter, Firebase, Next.js, TypeScript, Ruby on Rails, AWS"></a>
 
 <p align="center">
   <br>
@@ -16,21 +16,21 @@
 
 <p align="center"><a href="https://somedea.com/#contact">お仕事のご相談 ↗</a><br><br></p>
 
-<a href="https://somedea.com/"><img src="assets/projects.svg" width="100%" alt="Projects — 合同会社Somedea / Infinite ideas. Boundless possibilities."></a>
-<a href="https://shinsen-recorder.somedea.com/"><img src="assets/shinsen.svg" width="100%" alt="真戦メモ — 三國志 真戦の部隊編成、戦闘シミュレーション、戦報記録。iPhone / iPad / Android、累計1万ダウンロード突破"></a>
-<a href="https://my-kabuka.somedea.com/"><img src="assets/kabuka.svg" width="100%" alt="マイ株価 — 世界の株価指数と為替を好きな順に並べて一覧表示できるWebサービス"></a>
+<a href="https://somedea.com/"><img src="assets/cards/projects.svg" width="100%" alt="Projects — 合同会社Somedea / Infinite ideas. Boundless possibilities."></a>
+<a href="https://shinsen-recorder.somedea.com/"><img src="assets/cards/shinsen.svg" width="100%" alt="真戦メモ — 三國志 真戦の部隊編成、戦闘シミュレーション、戦報記録。iPhone / iPad / Android、累計1万ダウンロード突破"></a>
+<a href="https://my-kabuka.somedea.com/"><img src="assets/cards/kabuka.svg" width="100%" alt="マイ株価 — 世界の株価指数と為替を好きな順に並べて一覧表示できるWebサービス"></a>
 
-<picture><source media="(prefers-color-scheme: dark)" srcset="assets/tools-dark.svg"><img src="assets/tools-light.svg" width="100%" alt="Open Source — Developer tools"></picture>
-<a href="https://github.com/hisaya-sugita/visual-review-deck"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/deck-dark.svg"><img src="assets/deck-light.svg" width="100%" alt="visual-review-deck — 画面の変更点をスマホで一枚ずつレビュー"></picture></a>
-<a href="https://github.com/hisaya-sugita/claude-codex-bridge"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/bridge-dark.svg"><img src="assets/bridge-light.svg" width="100%" alt="claude-codex-bridge — Claude Code と Codex のセッションをつなぐ"></picture></a>
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/cards/tools-dark.svg"><img src="assets/cards/tools-light.svg" width="100%" alt="Open Source — Developer tools"></picture>
+<a href="https://github.com/hisaya-sugita/visual-review-deck"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/cards/deck-dark.svg"><img src="assets/cards/deck-light.svg" width="100%" alt="visual-review-deck — 画面の変更点をスマホで一枚ずつレビュー"></picture></a>
+<a href="https://github.com/hisaya-sugita/claude-codex-bridge"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/cards/bridge-dark.svg"><img src="assets/cards/bridge-light.svg" width="100%" alt="claude-codex-bridge — Claude Code と Codex のセッションをつなぐ"></picture></a>
 
-<picture><source media="(prefers-color-scheme: dark)" srcset="assets/skills-dark.svg"><img src="assets/skills-light.svg" width="100%" alt="Skills — Swift, Flutter, TypeScript, React, Next.js, Ruby on Rails, Firebase, PostgreSQL, AWS, Docker, Terraform, Cloudflare"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/cards/skills-dark.svg"><img src="assets/cards/skills-light.svg" width="100%" alt="Skills — Swift, Flutter, TypeScript, React, Next.js, Ruby on Rails, Firebase, PostgreSQL, AWS, Docker, Terraform, Cloudflare"></picture>
 
-<picture><source media="(prefers-color-scheme: dark)" srcset="assets/github-dark.svg"><img src="assets/github-light.svg" width="100%" alt="GitHub — 過去1年間の週別コントリビューション、活動日数、最長連続日数、週間最多件数、平日と週末の内訳"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/cards/github-dark.svg"><img src="assets/cards/github-light.svg" width="100%" alt="GitHub — 過去1年間の週別コントリビューション、活動日数、最長連続日数、週間最多件数、平日と週末の内訳"></picture>
 
-<picture><source media="(prefers-color-scheme: dark)" srcset="assets/timeline-dark.svg"><img src="assets/timeline-light.svg" width="100%" alt="業務委託の実績 — 2026年から鉄道会社の公式アプリ、2025年から歯科医院向けSaaS、2024〜2026年に料理動画・ポイ活アプリ、2022〜2023年に商業施設の公式アプリを開発"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/cards/timeline-dark.svg"><img src="assets/cards/timeline-light.svg" width="100%" alt="業務委託の実績 — 2026年から鉄道会社の公式アプリ、2025年から歯科医院向けSaaS、2024〜2026年に料理動画・ポイ活アプリ、2022〜2023年に商業施設の公式アプリを開発"></picture>
 
-<a href="https://somedea.com/#contact"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/contact-dark.svg"><img src="assets/contact-light.svg" width="100%" alt="お仕事のご相談 — somedea.com"></picture></a>
+<a href="https://somedea.com/#contact"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/cards/contact-dark.svg"><img src="assets/cards/contact-light.svg" width="100%" alt="お仕事のご相談 — somedea.com"></picture></a>
 
 <details>
 <summary>開発のご依頼について・AIとの働き方・実績の詳細</summary>

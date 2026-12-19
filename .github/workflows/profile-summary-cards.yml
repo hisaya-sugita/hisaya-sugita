@@ -31,7 +31,7 @@ jobs:
           }' | python3 scripts/activity.py
       - name: Publish changed charts
         run: |
-          git add assets/arcade/github-{desktop,mobile}-{dark,light}.svg
+          git add assets/arcade/github-desktop-{dark,light}.svg assets/arcade/github-mobile.svg
           git diff --cached --quiet && exit 0
           git config user.name 'github-actions[bot]'
           git config user.email '41898282+github-actions[bot]@users.noreply.github.com'

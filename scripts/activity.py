@@ -50,7 +50,7 @@ def render(layout, colors, total, counts, stats):
     left, width, baseline, step, gap = (15, 302, 161, 5, 1) if mobile else (28, 652, 211, 7, 3)
     pitch = width / len(counts)
     peak = max(counts) or 1
-    parts = [f'<g fill="{colors["ink"]}">',
+    parts = ['<g fill="$ink">',
              number(total, left, 56 if mobile else 80, 56 if mobile else 82)]
     for i, value in enumerate(stats):
         x = left + (i + .5) * width / 3
@@ -62,20 +62,35 @@ def render(layout, colors, total, counts, stats):
         x = left + i * pitch
         # A column contains up to 16 blocks, relative to the busiest week.
         for level in range(max(1, round(16 * count / peak))):
-            color = '#ffdc55' if level >= 12 else colors['high' if level >= 7 else 'low']
+            color = '#ffdc55' if level >= 12 else ('$high' if level >= 7 else '$low')
             y = baseline - (level + 1) * step
             parts.append(f'<rect x="{x:.3f}" y="{y}" width="{pitch-gap:.3f}" '
                          f'height="{step-1}" fill="{color}"/>')
     title = (f'{total:,} contributions in the last year, {stats[0]} active days, '
              f'{stats[1]} day longest streak, {stats[2]} contributions in the busiest week')
-    template = Template((MEDIA / f'activity-{layout}.svg.in').read_text())
-    return template.substitute(colors, title=title, chart='\n'.join(parts))
+    source = (MEDIA / f'activity-{layout}.svg.in').read_text()
+    source = source.replace('$chart', '\n'.join(parts))
+    if mobile:
+        source = mobile_theme(source)
+    template = Template(source)
+    return template.substitute(colors, title=title)
+
+
+def mobile_theme(source):
+    # GitHub selects this SVG by width. Use the page's palette inside it.
+    styles = []
+    for key, color in THEMES['dark'].items():
+        source = source.replace(f'fill="${key}"', f'class="{key}" fill="${key}"')
+        styles.append(f'.{key} {{ fill: {color} }}')
+    css = '<style>@media (prefers-color-scheme: dark) {\n' + '\n'.join(styles) + '\n}</style>'
+    return source.replace('</title>', '</title>\n' + css)
 
 
 if __name__ == '__main__':
     data = json.load(sys.stdin)['data']['user']['contributionsCollection']['contributionCalendar']
     summary = summarize(data)
-    for layout in ('desktop', 'mobile'):
-        for theme, palette in THEMES.items():
-            path = ASSETS / f'github-{layout}-{theme}.svg'
-            path.write_text(render(layout, palette, *summary))
+    for theme, palette in THEMES.items():
+        path = ASSETS / f'github-desktop-{theme}.svg'
+        path.write_text(render('desktop', palette, *summary))
+    mobile = render('mobile', THEMES['light'], *summary)
+    (ASSETS / 'github-mobile.svg').write_text(mobile)

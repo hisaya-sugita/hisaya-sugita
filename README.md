@@ -1,5 +1,5 @@
 <a href="https://somedea.com/"><img src="assets/kinoyama.png" width="100%" alt="KINOYAMA"></a>
-<a href="https://somedea.com/"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/hero-dark.svg"><img src="assets/hero-light.svg" width="100%" alt="Hisaya Sugita / きのやま — Mobile &amp; Full Stack Engineer / Swift, SwiftUI, Next.js, TypeScript, AWS"></picture></a>
+<a href="https://somedea.com/"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/hero-dark.svg"><img src="assets/hero-light.svg" width="100%" alt="Hisaya Sugita / きのやま — Mobile &amp; Full Stack Engineer / Swift, SwiftUI, Flutter, Firebase, Next.js, TypeScript, Ruby on Rails, AWS"></picture></a>
 
 こんにちは、**きのやま**です。<br>
 [Somedea](https://somedea.com/)という小さな会社を営んでいます。
@@ -22,7 +22,7 @@
 <a href="https://github.com/hisaya-sugita/visual-review-deck"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/deck-dark.svg"><img src="assets/deck-light.svg" width="100%" alt="visual-review-deck — 画面の変更点をスマホで一枚ずつレビュー"></picture></a>
 <a href="https://github.com/hisaya-sugita/claude-codex-bridge"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/bridge-dark.svg"><img src="assets/bridge-light.svg" width="100%" alt="claude-codex-bridge — Claude Code と Codex のセッションをつなぐ"></picture></a>
 
-<picture><source media="(prefers-color-scheme: dark)" srcset="assets/skills-dark.svg"><img src="assets/skills-light.svg" width="100%" alt="Skills — iOS: Swift, SwiftUI, UIKit, Swift Concurrency, SwiftData, StoreKit, XCTest, fastlane ／ Web: TypeScript, Next.js, React, PostgreSQL, Drizzle ORM, Firebase ／ Infra: AWS (ECS, RDS, S3, CloudFront), Terraform, Docker, Cloudflare, GitHub Actions ／ AI: Agentic engineering, Claude Code, Codex, MCP, Agent Skills, LLM API integration"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/skills-dark.svg"><img src="assets/skills-light.svg" width="100%" alt="Skills — Mobile: Swift, SwiftUI, Swift Concurrency, Flutter, UIKit, SwiftData, StoreKit, XCTest, fastlane ／ Web: TypeScript, Next.js, React, Ruby on Rails, PostgreSQL, Drizzle ORM, Firebase ／ Infra: AWS (ECS, RDS, S3, CloudFront), Terraform, Docker, Cloudflare, GitHub Actions ／ AI: Agentic engineering, Claude Code, Codex, MCP, Agent Skills, LLM API integration"></picture>
 
 <picture><source media="(prefers-color-scheme: dark)" srcset="assets/timeline-dark.svg"><img src="assets/timeline-light.svg" width="100%" alt="業務委託の実績 — 2026年から鉄道会社の公式アプリ、2025年から歯科医院向けSaaS、2024〜2026年に料理動画・ポイ活アプリ、2022〜2023年に商業施設の公式アプリを開発"></picture>
 
@@ -31,7 +31,7 @@
 <details>
 <summary>開発のご依頼について・AIとの働き方・実績の詳細</summary>
 
-Swift / SwiftUI のネイティブアプリと、Next.js / TypeScript / AWS のWebサービスを開発しています。
+モバイルアプリは Swift / SwiftUI や Flutter で、Webサービスは Next.js / TypeScript や Ruby on Rails で開発しています。インフラには AWS や Firebase を使っています。
 
 ## 頼めること
 
@@ -69,6 +69,6 @@ Swift / SwiftUI のネイティブアプリと、Next.js / TypeScript / AWS のW
 
 ## Skills
 
-iOS: Swift, SwiftUI, UIKit, Swift Concurrency, SwiftData, StoreKit, XCTest, fastlane ／ Web: TypeScript, Next.js, React, PostgreSQL, Drizzle ORM, Firebase ／ Infra: AWS (ECS, RDS, S3, CloudFront), Terraform, Docker, Cloudflare, GitHub Actions ／ AI: Agentic engineering, Claude Code, Codex, MCP, Agent Skills, LLM API integration
+Mobile: Swift, SwiftUI, Swift Concurrency, Flutter, UIKit, SwiftData, StoreKit, XCTest, fastlane ／ Web: TypeScript, Next.js, React, Ruby on Rails, PostgreSQL, Drizzle ORM, Firebase ／ Infra: AWS (ECS, RDS, S3, CloudFront), Terraform, Docker, Cloudflare, GitHub Actions ／ AI: Agentic engineering, Claude Code, Codex, MCP, Agent Skills, LLM API integration
 
 </details>

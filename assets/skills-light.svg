@@ -5,13 +5,13 @@
 <text x="30" y="70" text-anchor="start" font-size="40" font-weight="600" fill="#111819">Skills</text>
 <text x="730" y="70" text-anchor="end" font-size="24" font-weight="400" fill="#4f6064">Tools &amp; technologies</text>
 <rect x="30" y="96" width="700" height="1" fill="#d2dddf"/>
-<text x="30" y="152" text-anchor="start" font-size="25" font-weight="400" fill="#4f6064">iOS</text>
-<text x="236" y="152" text-anchor="start" font-size="25" font-weight="400" fill="#111819">Swift, SwiftUI, UIKit, Swift Concurrency</text>
-<text x="236" y="193" text-anchor="start" font-size="25" font-weight="400" fill="#111819">SwiftData, StoreKit, XCTest, fastlane</text>
+<text x="30" y="152" text-anchor="start" font-size="25" font-weight="400" fill="#4f6064">Mobile</text>
+<text x="236" y="152" text-anchor="start" font-size="25" font-weight="400" fill="#111819">Swift, SwiftUI, Swift Concurrency, Flutter</text>
+<text x="236" y="193" text-anchor="start" font-size="25" font-weight="400" fill="#111819">UIKit, SwiftData, StoreKit, XCTest, fastlane</text>
 <rect x="30" y="234" width="700" height="1" fill="#d2dddf"/>
 <text x="30" y="285" text-anchor="start" font-size="25" font-weight="400" fill="#4f6064">Web</text>
-<text x="236" y="285" text-anchor="start" font-size="25" font-weight="400" fill="#111819">TypeScript, Next.js, React, PostgreSQL</text>
-<text x="236" y="326" text-anchor="start" font-size="25" font-weight="400" fill="#111819">Drizzle ORM, Firebase</text>
+<text x="236" y="285" text-anchor="start" font-size="25" font-weight="400" fill="#111819">TypeScript, Next.js, React, Ruby on Rails</text>
+<text x="236" y="326" text-anchor="start" font-size="25" font-weight="400" fill="#111819">PostgreSQL, Drizzle ORM, Firebase</text>
 <rect x="30" y="367" width="700" height="1" fill="#d2dddf"/>
 <text x="30" y="418" text-anchor="start" font-size="25" font-weight="400" fill="#4f6064">Infrastructure</text>
 <text x="236" y="418" text-anchor="start" font-size="25" font-weight="400" fill="#111819">AWS (ECS, RDS, S3, CloudFront)</text>
